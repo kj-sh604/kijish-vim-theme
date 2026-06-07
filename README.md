@@ -4,6 +4,8 @@ a dark pastel colorscheme for vim/neovim, derived from the **Dark Pastel** palet
 
 part of the [kijish](https://kj-git.com/kijish-vscode-theme/) theme family.
 
+<img width="1190" height="865" alt="screenshot of the color scheme" src="https://kj-media.online/pics/kijish-vim-theme/screenshot_2026-06-07_04-23-12.png" />
+
 ## palette
 
 | role            | hex     |
